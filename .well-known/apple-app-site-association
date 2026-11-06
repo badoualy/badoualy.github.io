@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["F86698QLFY.com.badoualy.splitzy"],
+        "components": [
+          { "/": "/splitzy/join/*", "comment": "Splitzy trip invite links" }
+        ]
+      }
+    ]
+  }
+}
