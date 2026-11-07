@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tsukiji — Support</title>
+    <meta name="description" content="Tsukiji: learn Japanese kanji and vocabulary, from hiragana to JLPT N1. Help and contact.">
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #1a1a1a;
+            --muted: #5a5a5a;
+            --accent: #00796b;
+            --border: #e5e5e5;
+            --code-bg: #f5f5f7;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #111214;
+                --text: #ececec;
+                --muted: #a0a0a0;
+                --accent: #4db6ac;
+                --border: #2a2c30;
+                --code-bg: #1c1d20;
+            }
+        }
+        * { box-sizing: border-box; }
+        html, body {
+            margin: 0;
+            padding: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 96px;
+        }
+        h1 {
+            font-size: 2rem;
+            margin: 0 0 8px;
+            letter-spacing: -0.02em;
+        }
+        h2 {
+            font-size: 1.25rem;
+            margin: 40px 0 12px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 6px;
+        }
+        h3 { font-size: 1rem; margin: 20px 0 6px; }
+        p, ul { margin: 0 0 14px; }
+        ul { padding-left: 22px; }
+        li { margin-bottom: 6px; }
+        .meta {
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-bottom: 32px;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        a:hover { text-decoration: underline; }
+        .callout {
+            background: var(--code-bg);
+            border-left: 3px solid var(--accent);
+            padding: 12px 16px;
+            margin: 16px 0;
+        }
+    </style>
+</head>
+<body>
+<main>
+    <h1>Tsukiji</h1>
+    <p class="meta">Learn Japanese kanji and vocabulary, from your first hiragana to JLPT N1</p>
+
+    <div class="callout">
+        Need help, found a wrong reading or meaning? Write to us:
+        <a href="mailto:tsukiji.app.support@gmail.com">tsukiji.app.support@gmail.com</a>
+    </div>
+
+    <h2>Support</h2>
+
+    <h3>Where is my progress saved?</h3>
+    <p>On your device only. Tsukiji has no account and no cloud sync: your reviews, lists and settings stay on your
+        phone and are included in its regular backups. Uninstalling the app deletes them.</p>
+
+    <h3>I don't get the daily reminder</h3>
+    <p>Turn it on in the app: Settings → Reminder → Daily reminder. Then check that notifications are allowed for Tsukiji in your phone's
+        settings (iPhone: Settings → Notifications → Tsukiji; Android: Settings → Apps → Tsukiji → Notifications).</p>
+
+    <h3>How do I change how kanji are displayed?</h3>
+    <p>Settings → Appearance → Kanji style lets you pick the kanji font. Settings → Show while studying shows or hides meanings,
+        kana, furigana and rōmaji.</p>
+
+    <h3>How do I change how many new cards I study each day?</h3>
+    <p>Settings → Daily review sets your daily goal and the number of new cards.</p>
+
+    <h3>How do I delete my data?</h3>
+    <p>Uninstall the app to remove everything stored on your device. Release builds send anonymous crash reports
+        (no account, no personal data); to have them deleted, email us. See the
+        <a href="privacy-policy">privacy policy</a> for details.</p>
+
+    <h2>Legal</h2>
+    <ul>
+        <li><a href="privacy-policy">Privacy policy</a></li>
+        <li><a href="terms-of-use">Terms of use</a> (including data and font credits)</li>
+        <li><a href="mentions-legales">Legal notice / Mentions légales</a></li>
+    </ul>
+</main>
+</body>
+</html>
