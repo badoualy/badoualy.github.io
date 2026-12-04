@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vilympiades — Privacy Policy</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #1a1a1a;
+            --muted: #5a5a5a;
+            --accent: #b5532f;
+            --border: #e5e5e5;
+            --code-bg: #f5f5f7;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #111214;
+                --text: #ececec;
+                --muted: #a0a0a0;
+                --accent: #e8906c;
+                --border: #2a2c30;
+                --code-bg: #1c1d20;
+            }
+        }
+        * { box-sizing: border-box; }
+        html, body {
+            margin: 0;
+            padding: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 96px;
+        }
+        h1 {
+            font-size: 2rem;
+            margin: 0 0 8px;
+            letter-spacing: -0.02em;
+        }
+        h2 {
+            font-size: 1.25rem;
+            margin: 40px 0 12px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 6px;
+        }
+        h3 {
+            font-size: 1.05rem;
+            margin: 24px 0 8px;
+        }
+        p, ul, ol { margin: 0 0 14px; }
+        ul, ol { padding-left: 22px; }
+        li { margin-bottom: 6px; }
+        .meta {
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-bottom: 32px;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        a:hover { text-decoration: underline; }
+        code, kbd {
+            background: var(--code-bg);
+            padding: 1px 6px;
+            border-radius: 4px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 0.92em;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0 20px;
+            font-size: 0.95rem;
+        }
+        th, td {
+            border: 1px solid var(--border);
+            padding: 8px 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background: var(--code-bg);
+            font-weight: 600;
+        }
+        .callout {
+            background: var(--code-bg);
+            border-left: 3px solid var(--accent);
+            padding: 12px 16px;
+            margin: 16px 0;
+            border-radius: 4px;
+        }
+        footer {
+            margin-top: 56px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+<main>
+    <h1>Vilympiades — Privacy Policy</h1>
+    <p class="meta">
+        Effective date: <strong>4 December 2026</strong> &middot; Last updated: 4 December 2026
+    </p>
+
+    <p>
+        This Privacy Policy describes how <strong>Vilympiades</strong> (the &ldquo;App&rdquo;, &ldquo;we&rdquo;,
+        &ldquo;us&rdquo;) collects, uses, stores and shares personal data when you use the App on Android or any
+        related services. The App is published by <strong>Yannick Badoual</strong>, acting as an individual
+        developer based in <strong>France</strong>, who is the data controller within the meaning of the EU
+        General Data Protection Regulation (&ldquo;GDPR&rdquo;).
+    </p>
+
+    <div class="callout">
+        <strong>Quick summary.</strong> Vilympiades is a party quiz game played around a table: every player has
+        the App and one of them hosts. There is no account and no sign-in: each installation gets a random,
+        anonymous identifier. During a game, the player name you type, your answers and your score are shared
+        with the other players of the room through Google&rsquo;s Firebase platform in the EU, and the room is
+        deleted automatically within about 18 hours. We use Firebase Crashlytics for crash reports. We do not
+        show ads, we do not sell anything in the App, we do not use analytics, and we do not sell your data.
+    </div>
+
+    <h2>1. Who we are &amp; how to contact us</h2>
+    <p>
+        Data controller: <strong>Yannick Badoual</strong>, individual developer, France.<br>
+        Contact for any privacy request (access, deletion, etc.):
+        <a href="mailto:yann.badoual@gmail.com">yann.badoual@gmail.com</a>
+    </p>
+    <p>
+        If you live in the EU/EEA, you can also lodge a complaint with your local supervisory authority. In
+        France, this is the <em>Commission Nationale de l&rsquo;Informatique et des Libertés</em>
+        (CNIL — <a href="https://www.cnil.fr" target="_blank" rel="noopener">cnil.fr</a>).
+    </p>
+
+    <h2>2. What data we collect</h2>
+
+    <h3>2.1 Anonymous player identifier (Firebase Anonymous Authentication)</h3>
+    <p>
+        Vilympiades has <strong>no account, no login and no sign-in with Google or any other provider</strong>.
+        The first time you create or join a game, the App signs in to <strong>Firebase Authentication</strong>
+        anonymously, which gives your installation a random user identifier (&ldquo;anonymous uid&rdquo;). This
+        identifier is not linked to your name, email, phone number or Google account. It lets our backend know
+        which player sent which answer, and that only you can write your own answers. It is lost when you
+        uninstall the App or clear its data.
+    </p>
+
+    <h3>2.2 Game room data</h3>
+    <p>
+        When you host or join a game, the following data is stored in <strong>Google Cloud Firestore</strong>
+        (region <code>europe-west1</code>, Belgium, European Union), in a document for that game room:
+    </p>
+    <ul>
+        <li>the <strong>room code</strong> (6 random letters) and the game settings chosen by the host (rounds,
+            themes, timers, points);
+        </li>
+        <li>the <strong>player name</strong> you type (1 to 20 characters). It is <strong>visible to every
+            player of the room</strong>. You do not have to use your real name: a nickname is fine;
+        </li>
+        <li>whether you play with a buzzer box or on your phone;</li>
+        <li>your <strong>answers, buzzes, scores and bonuses</strong> during the game. Secret information (for
+            example a bonus you hold, or a hint only you can see) is computed by the host&rsquo;s App and stored in
+            a document that only you can read;
+        </li>
+        <li>your anonymous uid (section 2.1), to tie these entries to your installation.</li>
+    </ul>
+    <p>
+        The host&rsquo;s phone runs the game: it reads the players&rsquo; actions from Firestore and publishes the
+        game state back. <strong>Cloud Functions</strong> (region <code>europe-west1</code>) create room codes,
+        let players join, generate the quiz content of a game and delete old rooms (section 6).
+    </p>
+
+    <h3>2.3 Data stored only on your device</h3>
+    <p>
+        The game setups and templates you save, your recent games and your App settings are stored
+        <strong>locally on your phone</strong>. They are not sent to us. Uninstalling the App deletes them.
+    </p>
+
+    <h3>2.4 Music previews for blind tests (Deezer and Apple)</h3>
+    <p>
+        For blind-test rounds, the <strong>host&rsquo;s phone</strong> queries two public web services to get a
+        30-second preview of each track, then plays it:
+    </p>
+    <ul>
+        <li>the <strong>Deezer API</strong> (<code>api.deezer.com</code>), operated by Deezer S.A.;</li>
+        <li>the <strong>iTunes Search API</strong> (<code>itunes.apple.com</code>), operated by Apple.</li>
+    </ul>
+    <p>
+        Like any web request, these services receive the host device&rsquo;s <strong>IP address</strong> and the
+        request itself (a track identifier, or the artist and title of the track). No player name, identifier
+        or other personal data is sent to them. Only the host&rsquo;s phone contacts these services and plays
+        audio; the other players&rsquo; phones do not. These services process the request under their own
+        privacy policies
+        (<a href="https://www.deezer.com/legal/personal-datas" target="_blank" rel="noopener">Deezer</a>,
+        <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple</a>).
+    </p>
+
+    <h3>2.5 Crash and diagnostic data (Firebase Crashlytics)</h3>
+    <p>
+        We use <strong>Firebase Crashlytics</strong> to be notified when the App crashes or hits a serious
+        error, so we can fix it. When a crash happens, Crashlytics automatically collects and sends to
+        Google&rsquo;s servers:
+    </p>
+    <ul>
+        <li>the <strong>crash stack trace</strong> and the thread state at the moment of the crash;</li>
+        <li><strong>device information</strong>: brand, model, OS version, available RAM/storage, orientation,
+            whether the device is rooted;
+        </li>
+        <li><strong>app information</strong>: app version, build number, time since launch;</li>
+        <li>a Firebase-generated <strong>Crashlytics Installation UUID</strong> (a per-install identifier,
+            not your name), which lets us count how many distinct installations are affected by a given crash;
+        </li>
+        <li>your IP address, used <em>transiently</em> by Google to derive a coarse country/region and then
+            discarded.
+        </li>
+    </ul>
+    <p>
+        Crashlytics data is used solely for stability monitoring and debugging. It is <strong>not</strong>
+        used for advertising, profiling, or any other purpose.
+    </p>
+
+    <h3>2.6 Data we do <em>not</em> collect or share</h3>
+    <ul>
+        <li>The App only uses the Internet and network-state permissions. It does not access your contacts,
+            location, microphone, camera, photos or calendar.
+        </li>
+        <li>We do not ask for your email address, phone number, real name or any account.</li>
+        <li>We do not show ads and do not embed advertising, attribution or analytics SDKs.</li>
+        <li>There are no in-app purchases or subscriptions.</li>
+        <li>We do not sell, rent or trade personal data.</li>
+        <li>We do <strong>not share your data with any third party</strong> other than Google as our
+            processor (section 4), and the other players of the rooms you join, who see your player name,
+            answers and score as part of the game.
+        </li>
+    </ul>
+
+    <h2>3. Why we use your data (purposes &amp; legal bases)</h2>
+    <table>
+        <thead>
+        <tr>
+            <th>Purpose</th>
+            <th>Data used</th>
+            <th>Legal basis (GDPR Art. 6)</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>Identify your installation without an account</td>
+            <td>Anonymous uid</td>
+            <td>Performance of a contract (Art. 6(1)(b))</td>
+        </tr>
+        <tr>
+            <td>Run a game: create and join rooms, share names, answers and scores with the players of the
+                room, generate the quiz content
+            </td>
+            <td>Room data, player name, answers, scores, bonuses</td>
+            <td>Performance of a contract (Art. 6(1)(b))</td>
+        </tr>
+        <tr>
+            <td>Play blind-test music previews on the host&rsquo;s phone</td>
+            <td>Host device IP address, track search request</td>
+            <td>Performance of a contract (Art. 6(1)(b)) — feature the host chooses when adding blind-test
+                rounds
+            </td>
+        </tr>
+        <tr>
+            <td>Fix bugs, prevent abuse, secure the service</td>
+            <td>Crash logs, diagnostic data</td>
+            <td>Legitimate interest (Art. 6(1)(f)) — keeping the App reliable and secure</td>
+        </tr>
+        <tr>
+            <td>Comply with legal obligations (e.g. lawful requests)</td>
+            <td>Whatever is strictly required</td>
+            <td>Legal obligation (Art. 6(1)(c))</td>
+        </tr>
+        </tbody>
+    </table>
+
+    <h2>4. Who has access to your data (sub-processors)</h2>
+    <p>
+        We rely on the following processor. It acts on our documented instructions, only for the purposes
+        described below, and is bound by a data-protection agreement (DPA):
+    </p>
+    <ul>
+        <li>
+            <strong>Google Ireland Ltd. / Google LLC</strong> — Firebase Anonymous Authentication, Cloud
+            Firestore (region <code>europe-west1</code>), Cloud Functions (region <code>europe-west1</code>) and
+            Crashlytics.
+        </li>
+    </ul>
+    <p>
+        Deezer and Apple (section 2.4) are not our processors: the host&rsquo;s phone calls their public APIs
+        directly, and they act as independent providers under their own terms. Google Play, which distributes
+        the App, processes your download under Google&rsquo;s own terms.
+    </p>
+    <p>
+        Apart from these, <strong>we do not share your personal data with any third party</strong>, except
+        where strictly required by law (e.g. a valid request from a competent authority) or to establish,
+        exercise or defend legal claims.
+    </p>
+
+    <h2>5. Where your data is stored (international transfers)</h2>
+    <p>
+        Game rooms are stored on Cloud Firestore and processed by Cloud Functions in the
+        <strong>European Union</strong> (<code>europe-west1</code>). Firebase Authentication and Crashlytics
+        data may be processed on Google&rsquo;s global infrastructure, which may include the United States. The
+        Deezer and Apple requests made by the host&rsquo;s phone may also be handled outside the EU.
+    </p>
+    <p>
+        Transfers to Google outside the EEA rely on the <strong>European Commission&rsquo;s Standard Contractual
+        Clauses</strong> and, where applicable, on Google&rsquo;s certification under the
+        <strong>EU-U.S. Data Privacy Framework</strong>, which together provide appropriate safeguards under
+        Articles 45–46 GDPR.
+    </p>
+
+    <h2>6. How long we keep your data</h2>
+    <table>
+        <thead>
+        <tr>
+            <th>Category</th>
+            <th>Retention</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>Game rooms (room code, settings, player names, answers, scores, bonuses)</td>
+            <td>Deleted automatically by a scheduled job <strong>12 hours after the room&rsquo;s last
+                update</strong>. The job runs every 6 hours, so a room is gone at the latest about
+                <strong>18 hours</strong> after the game ends.
+            </td>
+        </tr>
+        <tr>
+            <td>Anonymous uid (Firebase Authentication)</td>
+            <td>Kept by Firebase while the installation uses it. It is no longer usable once you uninstall the
+                App or clear its data; we delete it on request (section 8).
+            </td>
+        </tr>
+        <tr>
+            <td>Saved game setups, recent games, settings</td>
+            <td>On your device only, until you delete them or uninstall the App.</td>
+        </tr>
+        <tr>
+            <td>Crash logs and diagnostic data (Crashlytics)</td>
+            <td>Up to <strong>90 days</strong> for individual crash reports; aggregated, non-identifying
+                stability metrics may be kept longer for trend analysis.
+            </td>
+        </tr>
+        </tbody>
+    </table>
+
+    <h2>7. Other players</h2>
+    <p>
+        Vilympiades is a multiplayer game: the player name you choose, your answers, your buzzes and your score
+        are shown to the other players of the room, on their phones and on the host&rsquo;s screen. Choose a
+        name you are comfortable sharing with them. Anyone who knows a room&rsquo;s code can open the room while
+        it exists, so only share the code with the people you play with. Secret information (such as a bonus
+        you hold) is only shown to you; the host&rsquo;s App, which runs the game, computes it.
+    </p>
+
+    <h2>8. Your rights</h2>
+    <p>
+        Under the GDPR and French <em>Loi Informatique et Libertés</em>, you have the right to:
+    </p>
+    <ul>
+        <li>access the personal data we hold about you;</li>
+        <li>rectify inaccurate or incomplete data;</li>
+        <li>erase your data (&ldquo;right to be forgotten&rdquo;);</li>
+        <li>restrict or object to certain processing;</li>
+        <li>data portability — receive your data in a structured, commonly-used and machine-readable
+            format;
+        </li>
+        <li>define directives on what happens to your data after your death;</li>
+        <li>lodge a complaint with the CNIL or another supervisory authority.</li>
+    </ul>
+    <p>
+        To exercise any of these rights, contact us at
+        <a href="mailto:yann.badoual@gmail.com">yann.badoual@gmail.com</a>. Because there
+        is no account, we may need details that let us find your data, such as the room code and the player name
+        you used, and the approximate time of the game.
+    </p>
+
+    <h3>8.1 Deleting your data</h3>
+    <ul>
+        <li><strong>Game rooms</strong> delete themselves within about 18 hours (section 6); you do not need to
+            do anything.
+        </li>
+        <li><strong>Data on your phone</strong> (saved setups, recent games, settings): uninstall the App or
+            clear its data in your phone&rsquo;s settings.
+        </li>
+        <li><strong>Anonymous account data</strong>: email us and we will delete the anonymous uid and any data
+            still linked to it.
+        </li>
+    </ul>
+
+    <h2>9. Security &amp; data breaches</h2>
+    <p>
+        We rely on Google Firebase&rsquo;s infrastructure, which provides encryption in transit (TLS) and at
+        rest. Access to Firestore is controlled by security rules: rooms cannot be listed or searched, a room can
+        only be opened by an App that knows its code, each player can only write their own actions, and a
+        player&rsquo;s secret information can only be read by that player (it is written by the host&rsquo;s
+        App). We restrict administrative access to data to what is strictly
+        necessary to operate and troubleshoot the App.
+    </p>
+    <p>
+        Despite these measures, no system is 100% secure. In the event of a personal data breach likely to
+        result in a risk to your rights and freedoms, we will notify the CNIL within <strong>72 hours</strong>
+        of becoming aware of it (Article 33 GDPR). If the breach is likely to result in a <em>high</em>
+        risk, we will also inform users without undue delay (Article 34 GDPR), describing the nature of the
+        breach, its likely consequences, and the measures taken or proposed to address it.
+    </p>
+
+    <h2>10. Children</h2>
+    <p>
+        Vilympiades is not directed to children under 13. You must be at least <strong>13 years old</strong> to
+        use the App, or <strong>16</strong> (or the higher age of digital consent applicable in your country)
+        where EU/EEA law requires it, unless a parent or guardian has given consent. The App asks for no account
+        or contact details, but the player name you type is shared with the other players of a room. If we learn
+        that we have collected data from a child below that age without parental consent, we will delete it.
+    </p>
+
+    <h2>11. Changes to this Policy</h2>
+    <p>
+        We may update this Privacy Policy from time to time. Material changes will be highlighted in the App
+        or on this page before they take effect. The &ldquo;Effective date&rdquo; at the top of this page
+        always reflects the latest version.
+    </p>
+
+    <h2>12. Contact</h2>
+    <p>
+        Questions or requests? Email
+        <a href="mailto:yann.badoual@gmail.com">yann.badoual@gmail.com</a>.
+        See also the <a href="terms-of-use.html">Terms of Use</a> and the
+        <a href="mentions-legales.html">Mentions Légales</a>.
+    </p>
+
+    <footer>
+        &copy; 2026 Yannick Badoual. Vilympiades is an independent project and is not affiliated with Google,
+        Deezer, Apple or any other third party mentioned in this Policy.
+    </footer>
+</main>
+</body>
+</html>
