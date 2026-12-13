@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brickr — Triathlon planner</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #1a1a1a;
+            --muted: #5a5a5a;
+            --accent: #d45400;
+            --border: #e5e5e5;
+            --code-bg: #f5f5f7;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #111214;
+                --text: #ececec;
+                --muted: #a0a0a0;
+                --accent: #ff8a3d;
+                --border: #2a2c30;
+                --code-bg: #1c1d20;
+            }
+        }
+        * { box-sizing: border-box; }
+        html, body {
+            margin: 0;
+            padding: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 96px;
+        }
+        h1 {
+            font-size: 2rem;
+            margin: 0 0 8px;
+            letter-spacing: -0.02em;
+        }
+        h2 {
+            font-size: 1.25rem;
+            margin: 40px 0 12px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 6px;
+        }
+        h3 {
+            font-size: 1.05rem;
+            margin: 24px 0 8px;
+        }
+        p, ul, ol { margin: 0 0 14px; }
+        ul, ol { padding-left: 22px; }
+        li { margin-bottom: 6px; }
+        .meta {
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-bottom: 32px;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        a:hover { text-decoration: underline; }
+        code, kbd {
+            background: var(--code-bg);
+            padding: 1px 6px;
+            border-radius: 4px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 0.92em;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0 20px;
+            font-size: 0.95rem;
+        }
+        th, td {
+            border: 1px solid var(--border);
+            padding: 8px 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background: var(--code-bg);
+            font-weight: 600;
+        }
+        .callout {
+            background: var(--code-bg);
+            border-left: 3px solid var(--accent);
+            padding: 12px 16px;
+            margin: 16px 0;
+            border-radius: 4px;
+        }
+        footer {
+            margin-top: 56px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+<main>
+<h1>Brickr</h1>
+<p class="meta">Brickr &ndash; Triathlon planner: your intervals.icu triathlon week, at a glance</p>
+<p>Brickr shows the training plan you keep on <a href="https://intervals.icu" target="_blank" rel="noopener">intervals.icu</a> week by week, with the volume per sport (swim, bike, run), and
+keeps your calendar in step: when you do a session on another day than planned, it offers to move the planned
+session to that day so intervals.icu pairs them. Android app; you need an intervals.icu account.</p>
+<div class="callout">Need help? Write to <a href="mailto:yann.badoual@gmail.com">yann.badoual@gmail.com</a></div>
+<h2>Support</h2>
+<h3>How do I sign in?</h3>
+<p>Tap &ldquo;Sign in with intervals.icu&rdquo;, sign in to intervals.icu in the page that opens and authorise
+Brickr. You come back to the App, which loads your current week.</p>
+<h3>A session I did doesn&rsquo;t show as done</h3>
+<p>Brickr shows what intervals.icu has. intervals.icu pairs an activity with a planned session when they are on the
+same day, of the same sport, with a training load within about 50% of the plan. Tap refresh on the home screen,
+and check the pairing in intervals.icu.</p>
+<h3>How does the session move work?</h3>
+<p>When you do a session before its planned day, Brickr notifies you and offers to move the next matching planned
+session (same sport, within the next 2 days) to that day. Tap &ldquo;Move&rdquo;, then &ldquo;Undo&rdquo; within a
+few seconds if you change your mind. You can make it automatic in Settings.</p>
+<h3>How do I delete my data?</h3>
+<p>Brickr has no server: your data stays on intervals.icu and in a copy on your phone. Log out (Settings &rarr; Log
+out) to delete the copy and revoke Brickr&rsquo;s access, or uninstall the App. See the
+<a href="privacy-policy.html">privacy policy</a>.</p>
+<h2>Legal</h2>
+<ul>
+<li><a href="privacy-policy.html">Privacy policy</a></li>
+<li><a href="terms-of-use.html">Terms of use</a></li>
+<li><a href="mentions-legales.html">Legal notice / Mentions légales</a></li>
+</ul>
+<p>Brickr is not affiliated with, endorsed by or sponsored by intervals.icu.</p>
+</main>
+</body>
+</html>
